@@ -82,6 +82,7 @@ function acceptLGPD() {
 function closeLGPD() {
   const popup = document.getElementById('lgpd-popup');
   if (!popup) return;
+  popup.classList.remove('translate-y-0', 'opacity-100');
   popup.classList.add('translate-y-4', 'opacity-0');
 }
 
