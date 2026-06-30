@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Termos e Condições - Brasil Equipamentos</title>
+  <meta name="description" content="Termos e condições de uso do site brasilequipamentos.com.br e política de cookies.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config = { darkMode: 'class', theme: { extend: { colors: { primary: { DEFAULT: '#DC3232', dark: '#D2312A' }, secondary: '#1D2327' } } } };</script>
+  <link rel="stylesheet" href="/assets/css/custom.css">
+</head>
+<body class="font-body bg-gray-50 text-gray-900 dark:bg-secondary dark:text-gray-100 antialiased">
+
+  <header id="site-header" class="site-header fixed top-0 left-0 right-0 z-50 transition-all duration-300">
+    <div class="section-container">
+      <div class="flex items-center justify-between h-16 lg:h-20">
+        <a href="/" class="flex items-center">
+          <img src="/assets/assetsHome/logo.webp" alt="Brasil Equipamentos" class="h-10 lg:h-12 w-auto object-contain rounded">
+        </a>
+        <nav class="hidden md:flex items-center gap-8" aria-label="Menu principal">
+          <a href="/" class="header-nav-link relative text-sm font-medium after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-primary after:transition-all after:duration-300 hover:after:w-full">Início</a>
+          <a href="/produtos/" class="header-nav-link relative text-sm font-medium after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-primary after:transition-all after:duration-300 hover:after:w-full">Produtos</a>
+          <a href="/sobre/" class="header-nav-link relative text-sm font-medium after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-primary after:transition-all after:duration-300 hover:after:w-full">Sobre</a>
+          <a href="/nossas-unidades/" class="header-nav-link relative text-sm font-medium after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-primary after:transition-all after:duration-300 hover:after:w-full">Unidades</a>
+          <a href="/trabalhe-conosco/" class="header-nav-link relative text-sm font-medium after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-primary after:transition-all after:duration-300 hover:after:w-full">Trabalhe conosco</a>
+          <a href="/contato/" class="header-nav-link relative text-sm font-medium after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-primary after:transition-all after:duration-300 hover:after:w-full">Contato</a>
+        </nav>
+        <div class="flex items-center gap-3">
+          <button onclick="toggleTheme()" class="header-icon-btn p-2 rounded-lg hover:bg-white/10 transition-colors" aria-label="Alternar tema">
+            <i id="icon-sun" class="fa-solid fa-sun"></i>
+            <i id="icon-moon" class="fa-solid fa-moon hidden"></i>
+          </button>
+          <button id="menu-toggle" class="md:hidden header-icon-btn p-2" aria-label="Abrir menu">
+            <i class="fa-solid fa-bars text-xl"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobile-menu" class="fixed inset-y-0 right-0 w-72 z-50 transform translate-x-full transition-transform duration-300 ease-in-out bg-white dark:bg-gray-900 shadow-2xl">
+    <div class="flex flex-col p-8 gap-6 mt-16">
+      <a href="/" class="mobile-link text-xl font-medium">Início</a>
+      <a href="/produtos/" class="mobile-link text-xl font-medium">Produtos</a>
+      <a href="/sobre/" class="mobile-link text-xl font-medium">Sobre</a>
+      <a href="/nossas-unidades/" class="mobile-link text-xl font-medium">Unidades</a>
+      <a href="/trabalhe-conosco/" class="mobile-link text-xl font-medium">Trabalhe conosco</a>
+      <a href="/contato/" class="mobile-link text-xl font-medium">Contato</a>
+    </div>
+  </div>
+  <div id="overlay" class="fixed inset-0 bg-black/50 z-40 hidden opacity-0 transition-opacity duration-300"></div>
+
+  <main>
+    <section id="page-hero" class="relative pt-32 lg:pt-40 pb-16 lg:pb-20 bg-secondary text-white">
+      <div class="section-container max-w-4xl relative" data-aos="fade-up">
+        <h1 class="font-display text-5xl lg:text-6xl mb-4">Termos e Condições</h1>
+        <p class="text-gray-400 mb-8">Última atualização: 30 de junho de 2026</p>
+        <a href="#termos-intro" class="btn-primary">
+          Ler termos
+          <i class="fa-solid fa-arrow-down"></i>
+        </a>
+      </div>
+    </section>
+
+    <section id="termos-intro" class="py-12 lg:py-16 scroll-mt-32">
+      <div class="section-container max-w-4xl" data-aos="fade-up">
+        <h2 class="font-display text-3xl text-primary mb-4">1. Introdução</h2>
+        <p class="text-gray-600 dark:text-gray-300 mb-6">Bem-vindo ao site da Brasil Equipamentos (<strong>brasilequipamentos.com.br</strong>). Ao acessar e utilizar este site, você concorda com estes Termos e Condições. Caso não concorde, solicitamos que não utilize nossos serviços online.</p>
+        <a href="/contato/" class="btn-outline">Entre em contato <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </section>
+
+    <section id="termos-obrigacoes" class="py-12 lg:py-16 bg-white dark:bg-gray-900">
+      <div class="section-container max-w-4xl" data-aos="fade-up">
+        <h2 class="font-display text-3xl text-primary mb-4">2. Obrigações do usuário</h2>
+        <p class="text-gray-600 dark:text-gray-300 mb-6">O usuário compromete-se a utilizar o site de forma lícita, respeitando a legislação vigente e os direitos de terceiros. É proibido utilizar o site para fins fraudulentos, difamatórios ou que possam prejudicar a operação do site ou de terceiros.</p>
+        <a href="/contato/" class="btn-outline">Entre em contato <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </section>
+
+    <section id="termos-propriedade" class="py-12 lg:py-16">
+      <div class="section-container max-w-4xl" data-aos="fade-up">
+        <h2 class="font-display text-3xl text-primary mb-4">3. Propriedade intelectual</h2>
+        <h3 class="text-xl font-semibold mt-4 mb-2">3.1 Todos os direitos reservados</h3>
+        <p class="text-gray-600 dark:text-gray-300 mb-6">Todo o conteúdo deste site — incluindo textos, imagens, logotipos, marcas e layout — é de propriedade da Brasil Equipamentos ou de seus licenciadores, protegido pela legislação brasileira de direitos autorais e propriedade industrial.</p>
+        <a href="/contato/" class="btn-outline">Entre em contato <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </section>
+
+    <section id="termos-terceiros" class="py-12 lg:py-16 bg-white dark:bg-gray-900">
+      <div class="section-container max-w-4xl" data-aos="fade-up">
+        <h2 class="font-display text-3xl text-primary mb-4">4. Propriedade de terceiros</h2>
+        <p class="text-gray-600 dark:text-gray-300 mb-6">Marcas e produtos de terceiros mencionados neste site, como Elber Automotive, pertencem aos seus respectivos proprietários. A menção a essas marcas não implica endosso além da relação comercial declarada.</p>
+        <a href="/contato/" class="btn-outline">Entre em contato <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </section>
+
+    <section id="termos-uso" class="py-12 lg:py-16">
+      <div class="section-container max-w-4xl" data-aos="fade-up">
+        <h2 class="font-display text-3xl text-primary mb-4">5. Uso responsável</h2>
+        <p class="text-gray-600 dark:text-gray-300 mb-6">As informações disponibilizadas no site têm caráter informativo. Especificações de produtos, disponibilidade e preços devem ser confirmadas diretamente com nossas unidades antes de qualquer decisão de compra.</p>
+        <a href="/contato/" class="btn-outline">Entre em contato <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </section>
+
+    <section id="termos-ideias" class="py-12 lg:py-16 bg-white dark:bg-gray-900">
+      <div class="section-container max-w-4xl" data-aos="fade-up">
+        <h2 class="font-display text-3xl text-primary mb-4">6. Envio de ideias</h2>
+        <p class="text-gray-600 dark:text-gray-300 mb-6">Ideias, sugestões ou materiais enviados espontaneamente pelos usuários poderão ser utilizados pela Brasil Equipamentos sem obrigação de compensação, salvo acordo expresso por escrito.</p>
+        <a href="/contato/" class="btn-outline">Entre em contato <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </section>
+
+    <section id="termos-cessacao" class="py-12 lg:py-16">
+      <div class="section-container max-w-4xl" data-aos="fade-up">
+        <h2 class="font-display text-3xl text-primary mb-4">7. Cessação do uso</h2>
+        <p class="text-gray-600 dark:text-gray-300 mb-6">A Brasil Equipamentos reserva-se o direito de suspender ou encerrar o acesso de qualquer usuário que viole estes termos, sem aviso prévio.</p>
+        <a href="/contato/" class="btn-outline">Entre em contato <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </section>
+
+    <section id="termos-garantias" class="py-12 lg:py-16 bg-white dark:bg-gray-900">
+      <div class="section-container max-w-4xl" data-aos="fade-up">
+        <h2 class="font-display text-3xl text-primary mb-4">8. Garantias e responsabilidade</h2>
+        <p class="text-gray-600 dark:text-gray-300 mb-6">O site é fornecido "como está". A Brasil Equipamentos não garante disponibilidade ininterrupta e não se responsabiliza por danos decorrentes do uso ou impossibilidade de uso do site, dentro dos limites permitidos pela lei.</p>
+        <a href="/contato/" class="btn-outline">Entre em contato <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </section>
+
+    <section id="termos-privacidade" class="py-12 lg:py-16">
+      <div class="section-container max-w-4xl" data-aos="fade-up">
+        <h2 class="font-display text-3xl text-primary mb-4">9. Privacidade</h2>
+        <p class="text-gray-600 dark:text-gray-300 mb-6">O tratamento de dados pessoais coletados por meio deste site segue a Lei Geral de Proteção de Dados (LGPD — Lei nº 13.709/2018). Dados enviados por formulários são utilizados exclusivamente para atendimento, candidaturas ou comunicação solicitada pelo usuário.</p>
+        <a href="/contato/" class="btn-outline">Entre em contato <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </section>
+
+    <section id="cookies" class="py-12 lg:py-16 bg-white dark:bg-gray-900 scroll-mt-32">
+      <div class="section-container max-w-4xl" data-aos="fade-up">
+        <h2 class="font-display text-3xl text-primary mb-4">10. Política de cookies</h2>
+        <p class="text-gray-600 dark:text-gray-300">Utilizamos cookies e tecnologias similares para melhorar sua experiência de navegação, lembrar preferências (como tema claro/escuro) e analisar o tráfego do site.</p>
+        <p class="text-gray-600 dark:text-gray-300 mt-4"><strong>Categorias:</strong></p>
+        <ul class="list-disc pl-6 text-gray-600 dark:text-gray-300 space-y-2 mt-2 mb-6">
+          <li><strong>Funcionais:</strong> necessários para o funcionamento básico do site (sempre ativos).</li>
+          <li><strong>Preferências:</strong> armazenam escolhas como tema e consentimento LGPD.</li>
+          <li><strong>Estatísticos:</strong> ajudam a entender como os visitantes utilizam o site.</li>
+          <li><strong>Marketing:</strong> utilizados para personalizar conteúdo e anúncios, quando aplicável.</li>
+        </ul>
+        <p class="text-gray-600 dark:text-gray-300 mb-6">Você pode gerenciar ou recusar cookies nas configurações do seu navegador. A recusa de cookies não essenciais pode afetar algumas funcionalidades.</p>
+        <a href="/contato/" class="btn-outline">Entre em contato <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </section>
+
+    <section id="termos-exportacao" class="py-12 lg:py-16">
+      <div class="section-container max-w-4xl" data-aos="fade-up">
+        <h2 class="font-display text-3xl text-primary mb-4">11. Restrições à exportação e conformidade legal</h2>
+        <p class="text-gray-600 dark:text-gray-300 mb-6">O usuário declara estar em conformidade com todas as leis aplicáveis ao acessar o site a partir de qualquer jurisdição.</p>
+        <a href="/contato/" class="btn-outline">Entre em contato <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </section>
+
+    <section id="termos-cessao" class="py-12 lg:py-16 bg-white dark:bg-gray-900">
+      <div class="section-container max-w-4xl" data-aos="fade-up">
+        <h2 class="font-display text-3xl text-primary mb-4">12. Cessão</h2>
+        <p class="text-gray-600 dark:text-gray-300 mb-6">A Brasil Equipamentos pode ceder ou transferir seus direitos e obrigações decorrentes destes termos em caso de reorganização societária, fusão ou venda de ativos.</p>
+        <a href="/contato/" class="btn-outline">Entre em contato <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </section>
+
+    <section id="termos-violacoes" class="py-12 lg:py-16">
+      <div class="section-container max-w-4xl" data-aos="fade-up">
+        <h2 class="font-display text-3xl text-primary mb-4">13. Violações destes termos</h2>
+        <p class="text-gray-600 dark:text-gray-300 mb-6">Violações poderão resultar em medidas legais cabíveis, incluindo notificação às autoridades competentes.</p>
+        <a href="/contato/" class="btn-outline">Entre em contato <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </section>
+
+    <section id="termos-indenizacao" class="py-12 lg:py-16 bg-white dark:bg-gray-900">
+      <div class="section-container max-w-4xl" data-aos="fade-up">
+        <h2 class="font-display text-3xl text-primary mb-4">14. Indenização</h2>
+        <p class="text-gray-600 dark:text-gray-300 mb-6">O usuário concorda em indenizar a Brasil Equipamentos por quaisquer perdas decorrentes do uso indevido do site ou violação destes termos.</p>
+        <a href="/contato/" class="btn-outline">Entre em contato <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </section>
+
+    <section id="termos-renuncia" class="py-12 lg:py-16">
+      <div class="section-container max-w-4xl" data-aos="fade-up">
+        <h2 class="font-display text-3xl text-primary mb-4">15. Renúncia</h2>
+        <p class="text-gray-600 dark:text-gray-300 mb-6">A tolerância quanto ao descumprimento de qualquer disposição não constitui renúncia ao direito de exigir seu cumprimento.</p>
+        <a href="/contato/" class="btn-outline">Entre em contato <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </section>
+
+    <section id="termos-idioma" class="py-12 lg:py-16 bg-white dark:bg-gray-900">
+      <div class="section-container max-w-4xl" data-aos="fade-up">
+        <h2 class="font-display text-3xl text-primary mb-4">16. Idioma</h2>
+        <p class="text-gray-600 dark:text-gray-300 mb-6">Estes termos são redigidos em português do Brasil. Em caso de tradução, a versão em português prevalecerá.</p>
+        <a href="/contato/" class="btn-outline">Entre em contato <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </section>
+
+    <section id="termos-acordo" class="py-12 lg:py-16">
+      <div class="section-container max-w-4xl" data-aos="fade-up">
+        <h2 class="font-display text-3xl text-primary mb-4">17. Acordo integral</h2>
+        <p class="text-gray-600 dark:text-gray-300 mb-6">Estes Termos e Condições constituem o acordo integral entre o usuário e a Brasil Equipamentos quanto ao uso deste site.</p>
+        <a href="/contato/" class="btn-outline">Entre em contato <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </section>
+
+    <section id="termos-atualizacao" class="py-12 lg:py-16 bg-white dark:bg-gray-900">
+      <div class="section-container max-w-4xl" data-aos="fade-up">
+        <h2 class="font-display text-3xl text-primary mb-4">18. Atualização destes termos</h2>
+        <p class="text-gray-600 dark:text-gray-300 mb-6">Reservamo-nos o direito de alterar estes termos a qualquer momento. Alterações entram em vigor após publicação nesta página.</p>
+        <a href="/contato/" class="btn-outline">Entre em contato <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </section>
+
+    <section id="termos-jurisdicao" class="py-12 lg:py-16">
+      <div class="section-container max-w-4xl" data-aos="fade-up">
+        <h2 class="font-display text-3xl text-primary mb-4">19. Escolha da lei e jurisdição</h2>
+        <p class="text-gray-600 dark:text-gray-300 mb-6">Estes termos são regidos pelas leis da República Federativa do Brasil. Fica eleito o foro da Comarca de Curitiba, Paraná, para dirimir quaisquer controvérsias.</p>
+        <a href="/contato/" class="btn-outline">Entre em contato <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </section>
+
+    <section id="termos-contato" class="py-12 lg:py-16 bg-white dark:bg-gray-900">
+      <div class="section-container max-w-4xl" data-aos="fade-up">
+        <h2 class="font-display text-3xl text-primary mb-4">20. Informações de contato</h2>
+        <p class="text-gray-600 dark:text-gray-300 mb-4">Para dúvidas sobre estes termos, entre em contato:</p>
+        <ul class="list-none text-gray-600 dark:text-gray-300 space-y-2 mb-6">
+          <li><strong>Empresa:</strong> Brasil Equipamentos</li>
+          <li><strong>E-mail:</strong> <a href="mailto:contato@brasilequipamentos.com.br" class="text-primary hover:underline">contato@brasilequipamentos.com.br</a></li>
+          <li><strong>Telefone:</strong> <a href="tel:554132890252" class="text-primary hover:underline">(41) 3289-0252</a></li>
+          <li><strong>Endereço:</strong> BR-116, 20453 – Pinheirinho, Curitiba – PR, 81020-490</li>
+        </ul>
+        <a href="/contato/" class="btn-outline">Entre em contato <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer" class="bg-secondary text-gray-300 pt-16 pb-8">
+    <div class="section-container">
+      <div class="grid md:grid-cols-3 gap-12 mb-12">
+        <div>
+          <p class="font-display text-2xl text-white mb-4">BRASIL EQUIPAMENTOS</p>
+          <p class="text-sm leading-relaxed">Referência em equipamentos e acessórios para caminhões em todo o Brasil.</p>
+        </div>
+        <div>
+          <h3 class="font-semibold text-white mb-4">Navegação</h3>
+          <nav class="flex flex-col gap-2 text-sm">
+            <a href="/" class="hover:text-primary transition-colors">Início</a>
+            <a href="/produtos/" class="hover:text-primary transition-colors">Produtos</a>
+            <a href="/sobre/" class="hover:text-primary transition-colors">Sobre nós</a>
+            <a href="/nossas-unidades/" class="hover:text-primary transition-colors">Nossas Unidades</a>
+            <a href="/trabalhe-conosco/" class="hover:text-primary transition-colors">Trabalhe conosco</a>
+            <a href="/contato/" class="hover:text-primary transition-colors">Contato</a>
+          </nav>
+        </div>
+        <div>
+          <h3 class="font-semibold text-white mb-4">Contato</h3>
+          <div class="flex flex-col gap-2 text-sm">
+            <a href="mailto:contato@brasilequipamentos.com.br" class="hover:text-primary transition-colors"><i class="fa-solid fa-envelope mr-2"></i>contato@brasilequipamentos.com.br</a>
+            <a href="https://api.whatsapp.com/send/?phone=5541992238933&text=Ol%C3%A1%2C+venho+pelo+site+da+Brasil+Equipamentos+e+gostaria+de+mais+informa%C3%A7%C3%B5es." target="_blank" rel="noopener" class="hover:text-primary transition-colors"><i class="fa-brands fa-whatsapp mr-2"></i>Falar por WhatsApp</a>
+            <a href="tel:554132890252" class="hover:text-primary transition-colors"><i class="fa-solid fa-phone mr-2"></i>(41) 3289-0252</a>
+          </div>
+          <div class="flex gap-4 mt-4">
+            <a href="https://www.instagram.com/brasilequipamentos/" target="_blank" rel="noopener" aria-label="Instagram" class="hover:text-primary transition-colors text-xl">
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+            <a href="https://www.facebook.com/brequip/?locale=pt_BR" target="_blank" rel="noopener" aria-label="Facebook" class="hover:text-primary transition-colors text-xl">
+              <i class="fa-brands fa-facebook"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="border-t border-gray-700 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-sm">
+        <p>Brasil Equipamentos © 2026 Todos os direitos reservados</p>
+        <div class="flex gap-4">
+          <a href="/termos-e-condicoes/" class="hover:text-primary transition-colors">Termos & Condições</a>
+          <a href="/termos-e-condicoes/#cookies" class="hover:text-primary transition-colors">Cookies</a>
+        </div>
+        <p>Desenvolvido por <a href="https://conceitop.com.br" target="_blank" rel="noopener" class="text-primary hover:underline">Conceito Prime</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <a id="whatsapp-float" class="whatsapp-float" href="https://api.whatsapp.com/send/?phone=5541992238933&text=Ol%C3%A1%2C+venho+pelo+site+da+Brasil+Equipamentos+e+gostaria+de+mais+informa%C3%A7%C3%B5es." target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <div id="lgpd-popup" class="fixed bottom-4 left-4 z-50 max-w-xs bg-white dark:bg-gray-800 rounded-2xl shadow-2xl p-4 border border-gray-100 dark:border-gray-700 transform translate-y-4 opacity-0 transition-all duration-500">
+    <p class="text-xs text-gray-600 dark:text-gray-400 leading-relaxed">Usamos cookies para melhorar sua experiência. <a href="/termos-e-condicoes/#cookies" class="text-primary underline">Saiba mais</a></p>
+    <div class="flex gap-2 mt-3">
+      <button onclick="acceptLGPD()" class="flex-1 bg-primary text-white text-xs py-2 px-3 rounded-lg hover:opacity-90 transition-opacity font-medium">Aceitar</button>
+      <button onclick="closeLGPD()" class="flex-1 border border-gray-200 dark:border-gray-600 text-xs py-2 px-3 rounded-lg hover:bg-gray-50 dark:hover:bg-gray-700 transition-colors">Fechar</button>
+    </div>
+  </div>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="/assets/js/main.js"></script>
+</body>
+</html>

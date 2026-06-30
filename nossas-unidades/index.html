@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nossas Unidades - Brasil Equipamentos</title>
+  <meta name="description" content="Encontre a unidade Brasil Equipamentos mais próxima: Curitiba, Tijucas do Sul, Cuiabá e parceiro Aramis em Santo Estêvão.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config = { darkMode: 'class', theme: { extend: { colors: { primary: { DEFAULT: '#DC3232', dark: '#D2312A' }, secondary: '#1D2327' } } } };</script>
+  <link rel="stylesheet" href="/assets/css/custom.css">
+</head>
+<body class="font-body bg-gray-50 text-gray-900 dark:bg-secondary dark:text-gray-100 antialiased">
+
+  <header id="site-header" class="site-header fixed top-0 left-0 right-0 z-50 transition-all duration-300">
+    <div class="section-container">
+      <div class="flex items-center justify-between h-16 lg:h-20">
+        <a href="/" class="flex items-center">
+          <img src="/assets/assetsHome/logo.webp" alt="Brasil Equipamentos" class="h-10 lg:h-12 w-auto object-contain rounded">
+        </a>
+        <nav class="hidden md:flex items-center gap-8" aria-label="Menu principal">
+          <a href="/" class="header-nav-link relative text-sm font-medium after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-primary after:transition-all after:duration-300 hover:after:w-full">Início</a>
+          <a href="/produtos/" class="header-nav-link relative text-sm font-medium after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-primary after:transition-all after:duration-300 hover:after:w-full">Produtos</a>
+          <a href="/sobre/" class="header-nav-link relative text-sm font-medium after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-primary after:transition-all after:duration-300 hover:after:w-full">Sobre</a>
+          <a href="/nossas-unidades/" class="header-nav-link nav-link-active relative text-sm font-medium after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-primary after:transition-all after:duration-300 hover:after:w-full">Unidades</a>
+          <a href="/trabalhe-conosco/" class="header-nav-link relative text-sm font-medium after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-primary after:transition-all after:duration-300 hover:after:w-full">Trabalhe conosco</a>
+          <a href="/contato/" class="header-nav-link relative text-sm font-medium after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-primary after:transition-all after:duration-300 hover:after:w-full">Contato</a>
+        </nav>
+        <div class="flex items-center gap-3">
+          <button onclick="toggleTheme()" class="header-icon-btn p-2 rounded-lg hover:bg-white/10 transition-colors" aria-label="Alternar tema">
+            <i id="icon-sun" class="fa-solid fa-sun"></i>
+            <i id="icon-moon" class="fa-solid fa-moon hidden"></i>
+          </button>
+          <button id="menu-toggle" class="md:hidden header-icon-btn p-2" aria-label="Abrir menu">
+            <i class="fa-solid fa-bars text-xl"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobile-menu" class="fixed inset-y-0 right-0 w-72 z-50 transform translate-x-full transition-transform duration-300 ease-in-out bg-white dark:bg-gray-900 shadow-2xl">
+    <div class="flex flex-col p-8 gap-6 mt-16">
+      <a href="/" class="mobile-link text-xl font-medium">Início</a>
+      <a href="/produtos/" class="mobile-link text-xl font-medium">Produtos</a>
+      <a href="/sobre/" class="mobile-link text-xl font-medium">Sobre</a>
+      <a href="/nossas-unidades/" class="mobile-link text-xl font-medium text-primary">Unidades</a>
+      <a href="/trabalhe-conosco/" class="mobile-link text-xl font-medium">Trabalhe conosco</a>
+      <a href="/contato/" class="mobile-link text-xl font-medium">Contato</a>
+    </div>
+  </div>
+  <div id="overlay" class="fixed inset-0 bg-black/50 z-40 hidden opacity-0 transition-opacity duration-300"></div>
+
+  <main>
+    <section id="page-hero" class="relative pt-40 lg:pt-48 pb-20 lg:pb-28 text-white">
+      <div class="absolute inset-0 bg-cover bg-center" style="background-image: url('/assets/assetsHome/loja-ampla.webp');"></div>
+      <div class="absolute inset-0 hero-gradient"></div>
+      <div class="section-container text-center relative" data-aos="fade-up">
+        <h1 class="font-display text-5xl lg:text-7xl mb-4">Nossas Unidades</h1>
+        <p class="text-xl text-gray-300 max-w-2xl mx-auto mb-8">Do sul ao nordeste: encontre a Brasil Equipamentos mais próxima de você</p>
+        <a href="#unidades-lista" class="btn-primary">
+          Ver unidades
+          <i class="fa-solid fa-arrow-down"></i>
+        </a>
+      </div>
+    </section>
+
+    <section id="unidades-lista" class="py-20 lg:py-28 scroll-mt-32">
+      <div class="section-container">
+        <div class="grid md:grid-cols-2 gap-8 mb-10">
+
+          <article class="group bg-white dark:bg-gray-800 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300" data-aos="fade-up">
+            <div class="h-48 overflow-hidden rounded-t-2xl img-wrap -mx-0 -mt-0 mb-6">
+              <img src="/assets/assetsHome/curitiba.webp" alt="Loja Curitiba" class="w-full h-full object-cover">
+            </div>
+            <div class="px-8 pb-8">
+            <div class="flex items-center justify-between mb-6">
+              <h2 class="font-display text-3xl text-primary">Curitiba - PR</h2>
+              <span class="bg-primary/10 text-primary text-xs font-semibold px-3 py-1 rounded-full">Matriz</span>
+            </div>
+            <div class="space-y-4 text-gray-600 dark:text-gray-300">
+              <p class="flex items-start gap-3">
+                <i class="fa-solid fa-location-dot text-primary flex-shrink-0 mt-0.5"></i>
+                <a href="https://maps.app.goo.gl/DFsNLz2ewuTM7ASCA" target="_blank" rel="noopener" class="hover:text-primary transition-colors">BR-116, 20453 – Pinheirinho, Curitiba – PR, 81020-490</a>
+              </p>
+              <p class="flex items-start gap-3">
+                <i class="fa-solid fa-clock text-primary flex-shrink-0 mt-0.5"></i>
+                seg–sex 08:00–18:00 | fechado sáb/dom
+              </p>
+              <p class="flex items-start gap-3">
+                <i class="fa-solid fa-phone text-primary flex-shrink-0 mt-0.5"></i>
+                <a href="tel:554132890252" class="hover:text-primary transition-colors">(41) 3289-0252</a>
+              </p>
+            </div>
+            </div>
+          </article>
+
+          <article class="group bg-white dark:bg-gray-800 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300" data-aos="fade-up" data-aos-delay="100">
+            <div class="h-48 overflow-hidden rounded-t-2xl img-wrap mb-6">
+              <img src="/assets/assetsHome/tijucas-do-sul.webp" alt="Loja Tijucas do Sul" class="w-full h-full object-cover">
+            </div>
+            <div class="px-8 pb-8">
+            <div class="flex items-center justify-between mb-6">
+              <h2 class="font-display text-3xl text-primary">Tijucas do Sul - PR</h2>
+              <span class="bg-gray-100 dark:bg-gray-700 text-gray-600 dark:text-gray-300 text-xs font-semibold px-3 py-1 rounded-full">Filial</span>
+            </div>
+            <div class="space-y-4 text-gray-600 dark:text-gray-300">
+              <p class="flex items-start gap-3">
+                <i class="fa-solid fa-location-dot text-primary flex-shrink-0 mt-0.5"></i>
+                <a href="https://maps.app.goo.gl/mjxtmjP77icpiTRi8" target="_blank" rel="noopener" class="hover:text-primary transition-colors">Rodovia BR 376, KM 649, Posto Monte Carlo, 2, Tijucas do Sul – PR, 83190-000</a>
+              </p>
+              <p class="flex items-start gap-3">
+                <i class="fa-solid fa-clock text-primary flex-shrink-0 mt-0.5"></i>
+                seg–sex 08:00–18:30 | fechado sáb/dom
+              </p>
+              <p class="flex items-start gap-3">
+                <i class="fa-solid fa-phone text-primary flex-shrink-0 mt-0.5"></i>
+                <a href="tel:5541999164667" class="hover:text-primary transition-colors">(41) 99916-4667</a>
+              </p>
+            </div>
+            </div>
+          </article>
+
+          <article class="group bg-white dark:bg-gray-800 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300" data-aos="fade-up" data-aos-delay="200">
+            <div class="h-48 overflow-hidden rounded-t-2xl img-wrap mb-6">
+              <img src="/assets/assetsHome/cuiaba.webp" alt="Loja Cuiabá" class="w-full h-full object-cover">
+            </div>
+            <div class="px-8 pb-8">
+            <div class="flex items-center justify-between mb-6">
+              <h2 class="font-display text-3xl text-primary">Cuiabá - MT</h2>
+              <span class="bg-gray-100 dark:bg-gray-700 text-gray-600 dark:text-gray-300 text-xs font-semibold px-3 py-1 rounded-full">Filial</span>
+            </div>
+            <div class="space-y-4 text-gray-600 dark:text-gray-300">
+              <p class="flex items-start gap-3">
+                <i class="fa-solid fa-location-dot text-primary flex-shrink-0 mt-0.5"></i>
+                <a href="https://maps.app.goo.gl/2o5EPJLXT7oxTo148" target="_blank" rel="noopener" class="hover:text-primary transition-colors">BR-364, KM 393 – Distrito Industrial, Cuiabá – MT, 78000-000</a>
+              </p>
+              <p class="flex items-start gap-3">
+                <i class="fa-solid fa-clock text-primary flex-shrink-0 mt-0.5"></i>
+                seg–sex 07:30–18:00 | fechado sáb/dom
+              </p>
+              <p class="flex items-start gap-3">
+                <i class="fa-solid fa-phone text-primary flex-shrink-0 mt-0.5"></i>
+                <a href="tel:5565981385222" class="hover:text-primary transition-colors">(65) 98138-5222</a>
+              </p>
+            </div>
+            </div>
+          </article>
+
+          <article class="group bg-white dark:bg-gray-800 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300" data-aos="fade-up" data-aos-delay="300">
+            <div class="h-48 overflow-hidden rounded-t-2xl img-wrap mb-6">
+              <img src="/assets/assetsHome/aramis.webp" alt="Aramis Equipamentos" class="w-full h-full object-cover">
+            </div>
+            <div class="px-8 pb-8">
+            <div class="flex items-center justify-between mb-6">
+              <h2 class="font-display text-3xl text-primary">Aramis Equipamentos</h2>
+              <span class="bg-amber-100 dark:bg-amber-900/30 text-amber-700 dark:text-amber-400 text-xs font-semibold px-3 py-1 rounded-full">Loja Parceira</span>
+            </div>
+            <p class="text-sm text-gray-500 dark:text-gray-400 mb-4">Santo Estêvão – BA</p>
+            <div class="space-y-4 text-gray-600 dark:text-gray-300">
+              <p class="flex items-start gap-3">
+                <i class="fa-solid fa-location-dot text-primary flex-shrink-0 mt-0.5"></i>
+                <a href="https://maps.app.goo.gl/4RztYR6CoMgzsMfE7" target="_blank" rel="noopener" class="hover:text-primary transition-colors">Rodovia BR 116, KM 470, Posto Pau de Vela, Santo Estêvão – BA, 44190-000</a>
+              </p>
+              <p class="flex items-start gap-3">
+                <i class="fa-solid fa-clock text-primary flex-shrink-0 mt-0.5"></i>
+                seg–sex 07:00–18:30 | sáb 07:00–12:00 | fechado dom
+              </p>
+              <p class="flex items-start gap-3">
+                <i class="fa-solid fa-phone text-primary flex-shrink-0 mt-0.5"></i>
+                <a href="tel:557532451899" class="hover:text-primary transition-colors">(75) 3245-1899</a>
+              </p>
+            </div>
+            </div>
+          </article>
+
+        </div>
+        <div class="text-center" data-aos="fade-up">
+          <a href="/contato/" class="btn-primary">
+            Fale com nossa equipe
+            <i class="fa-solid fa-envelope"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="avaliacoes-google" class="py-20 lg:py-28 bg-white dark:bg-gray-900" aria-label="Depoimentos Google">
+      <div class="section-container">
+        <div class="text-center mb-12" data-aos="fade-up">
+          <div class="flex items-center justify-center gap-2 mb-3">
+            <svg class="w-6 h-6" viewBox="0 0 24 24"><path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/><path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/></svg>
+            <span class="text-primary font-semibold uppercase tracking-widest text-sm">Avaliações</span>
+          </div>
+          <h2 class="font-display text-4xl lg:text-5xl">Confira o que dizem nossos clientes</h2>
+        </div>
+        <div class="grid md:grid-cols-3 gap-8">
+          <article class="google-review-card" data-aos="fade-up">
+            <div class="flex items-start gap-3 mb-4">
+              <div class="google-avatar bg-primary">EJ</div>
+              <div class="flex-1">
+                <p class="font-semibold text-gray-900 dark:text-white">Evandro Jardim</p>
+                <div class="google-stars text-sm mt-1"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                <p class="google-badge mt-1"><svg class="w-3 h-3" viewBox="0 0 24 24"><path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/><path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/></svg> Avaliação no Google</p>
+              </div>
+            </div>
+            <p class="text-gray-600 dark:text-gray-300">"Top! Pessoal educado, me atendeu na hora. Super recomendo."</p>
+          </article>
+          <article class="google-review-card" data-aos="fade-up" data-aos-delay="100">
+            <div class="flex items-start gap-3 mb-4">
+              <div class="google-avatar bg-green-600">FT</div>
+              <div class="flex-1">
+                <p class="font-semibold text-gray-900 dark:text-white">Formigão Transportes</p>
+                <div class="google-stars text-sm mt-1"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                <p class="google-badge mt-1"><svg class="w-3 h-3" viewBox="0 0 24 24"><path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/><path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/></svg> Avaliação no Google</p>
+              </div>
+            </div>
+            <p class="text-gray-600 dark:text-gray-300">"Excelente atendimento. Preço justo. Serviços 100%."</p>
+          </article>
+          <article class="google-review-card" data-aos="fade-up" data-aos-delay="200">
+            <div class="flex items-start gap-3 mb-4">
+              <div class="google-avatar bg-blue-600">GR</div>
+              <div class="flex-1">
+                <p class="font-semibold text-gray-900 dark:text-white">Gilson Rocha</p>
+                <div class="google-stars text-sm mt-1"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                <p class="google-badge mt-1"><svg class="w-3 h-3" viewBox="0 0 24 24"><path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/><path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/></svg> Avaliação no Google</p>
+              </div>
+            </div>
+            <p class="text-gray-600 dark:text-gray-300">"Para quem precisa de acessórios de caminhões e camionetes, este é o lugar certo."</p>
+          </article>
+        </div>
+        <div class="text-center mt-10" data-aos="fade-up">
+          <a href="https://www.google.com/maps/place/Brasil+Equipamentos" target="_blank" rel="noopener" class="btn-google">
+            <svg class="w-5 h-5" viewBox="0 0 24 24"><path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/><path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/></svg>
+            Ver mais avaliações no Google
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer" class="bg-secondary text-gray-300 pt-16 pb-8">
+    <div class="section-container">
+      <div class="grid md:grid-cols-3 gap-12 mb-12">
+        <div>
+          <p class="font-display text-2xl text-white mb-4">BRASIL EQUIPAMENTOS</p>
+          <p class="text-sm leading-relaxed">Referência em equipamentos e acessórios para caminhões em todo o Brasil.</p>
+        </div>
+        <div>
+          <h3 class="font-semibold text-white mb-4">Navegação</h3>
+          <nav class="flex flex-col gap-2 text-sm">
+            <a href="/" class="hover:text-primary transition-colors">Início</a>
+            <a href="/produtos/" class="hover:text-primary transition-colors">Produtos</a>
+            <a href="/sobre/" class="hover:text-primary transition-colors">Sobre nós</a>
+            <a href="/nossas-unidades/" class="hover:text-primary transition-colors">Nossas Unidades</a>
+            <a href="/trabalhe-conosco/" class="hover:text-primary transition-colors">Trabalhe conosco</a>
+            <a href="/contato/" class="hover:text-primary transition-colors">Contato</a>
+          </nav>
+        </div>
+        <div>
+          <h3 class="font-semibold text-white mb-4">Contato</h3>
+          <div class="flex flex-col gap-2 text-sm">
+            <a href="mailto:contato@brasilequipamentos.com.br" class="hover:text-primary transition-colors"><i class="fa-solid fa-envelope mr-2"></i>contato@brasilequipamentos.com.br</a>
+            <a href="https://api.whatsapp.com/send/?phone=5541992238933&text=Ol%C3%A1%2C+venho+pelo+site+da+Brasil+Equipamentos+e+gostaria+de+mais+informa%C3%A7%C3%B5es." target="_blank" rel="noopener" class="hover:text-primary transition-colors"><i class="fa-brands fa-whatsapp mr-2"></i>Falar por WhatsApp</a>
+            <a href="tel:554132890252" class="hover:text-primary transition-colors"><i class="fa-solid fa-phone mr-2"></i>(41) 3289-0252</a>
+          </div>
+          <div class="flex gap-4 mt-4">
+            <a href="https://www.instagram.com/brasilequipamentos/" target="_blank" rel="noopener" aria-label="Instagram" class="hover:text-primary transition-colors text-xl">
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+            <a href="https://www.facebook.com/brequip/?locale=pt_BR" target="_blank" rel="noopener" aria-label="Facebook" class="hover:text-primary transition-colors text-xl">
+              <i class="fa-brands fa-facebook"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="border-t border-gray-700 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-sm">
+        <p>Brasil Equipamentos © 2026 Todos os direitos reservados</p>
+        <div class="flex gap-4">
+          <a href="/termos-e-condicoes/" class="hover:text-primary transition-colors">Termos & Condições</a>
+          <a href="/termos-e-condicoes/#cookies" class="hover:text-primary transition-colors">Cookies</a>
+        </div>
+        <p>Desenvolvido por <a href="https://conceitop.com.br" target="_blank" rel="noopener" class="text-primary hover:underline">Conceito Prime</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <a id="whatsapp-float" class="whatsapp-float" href="https://api.whatsapp.com/send/?phone=5541992238933&text=Ol%C3%A1%2C+venho+pelo+site+da+Brasil+Equipamentos+e+gostaria+de+mais+informa%C3%A7%C3%B5es." target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <div id="lgpd-popup" class="fixed bottom-4 left-4 z-50 max-w-xs bg-white dark:bg-gray-800 rounded-2xl shadow-2xl p-4 border border-gray-100 dark:border-gray-700 transform translate-y-4 opacity-0 transition-all duration-500">
+    <p class="text-xs text-gray-600 dark:text-gray-400 leading-relaxed">Usamos cookies para melhorar sua experiência. <a href="/termos-e-condicoes/#cookies" class="text-primary underline">Saiba mais</a></p>
+    <div class="flex gap-2 mt-3">
+      <button onclick="acceptLGPD()" class="flex-1 bg-primary text-white text-xs py-2 px-3 rounded-lg hover:opacity-90 transition-opacity font-medium">Aceitar</button>
+      <button onclick="closeLGPD()" class="flex-1 border border-gray-200 dark:border-gray-600 text-xs py-2 px-3 rounded-lg hover:bg-gray-50 dark:hover:bg-gray-700 transition-colors">Fechar</button>
+    </div>
+  </div>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="/assets/js/main.js"></script>
+</body>
+</html>
